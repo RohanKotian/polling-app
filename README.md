@@ -17,7 +17,6 @@ A real-time polling application built using Spring Boot, Angular, MySQL, and JPA
 - Spring Boot
 - Spring Data JPA
 - Hibernate
-- WebSockets
 - MySQL
 
 ### Frontend
